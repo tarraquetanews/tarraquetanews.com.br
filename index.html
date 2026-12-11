@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarraqueta News – Notícias de Salvador, Bahia, Brasil e do mundo</title>
+<meta name="description" content="Tarraqueta News: notícias de Salvador, Bahia, Brasil e do mundo. Política, futebol e entrevistas.">
+<style>
+:root{--azul:#1b3a6b;--vermelho:#e8383d;--logo:#fd5454;--amarelo:#ffc629;--texto:#1a1a1a;--cinza:#5f6670;--linha:#e3e6ea;--fundo:#f4f5f7}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--texto);background:var(--fundo);line-height:1.55}
+a{color:inherit;text-decoration:none}
+a:hover h2,a:hover h3{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.topo{background:var(--azul);color:#fff;font:13px/1.4 Arial,Helvetica,sans-serif}
+.topo .wrap{display:flex;justify-content:space-between;padding:6px 16px}
+header{background:var(--logo);border-bottom:5px solid var(--amarelo)}
+header .wrap{display:flex;align-items:center;gap:16px;padding:6px 16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:14px}
+.logo img{width:150px;height:118px;object-fit:cover;object-position:center;object-view-box:inset(13% 24% 13% 24%);flex:none;display:block}
+.logo b{display:block;font:900 30px/1.05 Arial Black,Arial,Helvetica,sans-serif;letter-spacing:-.5px;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.18)}
+.logo small{display:block;font:bold 13px Arial,Helvetica,sans-serif;color:#fff8d6;letter-spacing:1px;text-transform:uppercase;margin-top:6px}
+nav{background:var(--azul)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto}
+nav a{color:#fff;font:bold 14px Arial,Helvetica,sans-serif;text-transform:uppercase;padding:12px 14px;white-space:nowrap}
+nav a:hover{background:var(--vermelho)}
+main{padding:24px 0 40px}
+.capa{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+.card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#ccd}
+.card .txt{padding:14px 16px 16px}
+.chapeu{display:inline-block;font:bold 12px Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:1px;color:var(--vermelho);margin-bottom:6px}
+.card h2{font-size:30px;line-height:1.15;margin:0 0 10px}
+.card h3{font-size:19px;line-height:1.25;margin:0 0 8px}
+.card p{margin:0 0 10px;color:#333}
+.fonte{font:12px Arial,Helvetica,sans-serif;color:var(--cinza)}
+.fonte a{color:var(--azul);text-decoration:underline}
+.lateral{display:grid;gap:20px}
+.secao{margin-top:36px}
+.secao>h2{font:900 22px Arial Black,Arial,Helvetica,sans-serif;text-transform:uppercase;color:var(--azul);border-left:6px solid var(--vermelho);padding-left:10px;margin:0 0 16px}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grade.dois{grid-template-columns:repeat(2,1fr)}
+.aovivo{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+.video{position:relative;aspect-ratio:16/9;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.redes{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.redes a{font:bold 14px Arial,Helvetica,sans-serif;color:#fff;padding:9px 14px;border-radius:20px}
+.redes .yt{background:#e62117}.redes .ig{background:#c13584}.redes .tk{background:#111}
+.pulso{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--vermelho);margin-right:8px;vertical-align:middle;animation:p 1.4s infinite}
+@keyframes p{50%{opacity:.25}}
+.topo a{margin-left:12px;text-decoration:underline}
+footer{background:var(--azul);color:#dfe6f2;font:13px/1.6 Arial,Helvetica,sans-serif;padding:28px 0}
+footer .logo b{color:#fff}
+footer a{text-decoration:underline}
+.creditos{margin-top:14px;font-size:12px;color:#b8c3d6}
+@media (max-width:860px){.aovivo,.capa,.grade,.grade.dois{grid-template-columns:1fr}.card h2{font-size:24px}.logo b{font-size:20px}.logo img{width:110px;height:86px}.logo small{font-size:11px}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap"><span>Salvador, Bahia</span><span>Sexta-feira, 11 de dezembro de 2026 <a href="https://www.youtube.com/@tvtarraqueta" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/tvtarraqueta/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@tvtarraqueta" target="_blank" rel="noopener">TikTok</a></span></div></div>
+<header><div class="wrap">
+<a class="logo" href="#" aria-label="Tarraqueta News - página inicial">
+<img src="logo-tarraqueta.webp" alt="Logo Tarraqueta News">
+<div><b>TARRAQUETA NEWS</b><small>Notícias e entrevistas de Salvador, da Bahia, do Brasil e do mundo</small></div>
+</a>
+</div></header>
+<nav><div class="wrap">
+<a href="#aovivo">● Ao vivo</a><a href="#salvador">Salvador</a><a href="#bahia">Bahia e Política</a><a href="#futebol">Futebol</a><a href="#comunidades">Comunidades</a><a href="#entretenimento">Entretenimento</a><a href="#brasil">Brasil</a><a href="#mundo">Mundo</a>
+</div></nav>
+
+<main class="wrap">
+<section class="capa" id="salvador">
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bahia%20atinge%2060%25%20de%20renova%C3%A7%C3%A3o%20da%20frota%20intermunicipal%20de%20%C3%B4nibus%20(4115256150).jpg?width=1200" alt="Ônibus estacionados em garagem (imagem ilustrativa)">
+<div class="txt">
+<span class="chapeu">Salvador · Transporte</span>
+<h2>Salvador amanhece sem ônibus após assembleias de rodoviários</h2>
+<p>Os ônibus de Salvador não saíram das garagens no início da manhã desta sexta-feira (11). Os rodoviários fizeram assembleias para protestar contra a retirada dos cobradores, que deve começar no domingo (13), inicialmente aos domingos. O BRT também ficou parado.</p>
+<p>A previsão do sindicato da categoria era de que a frota voltasse a circular por volta das 8h. Quem depende do transporte deve acompanhar os avisos da Semob antes de sair de casa.</p>
+<span class="fonte">Fonte: <a href="https://mixvale.com.br/2026/12/11/salvador-fica-sem-onibus-apos-assembleias-de-rodoviarios" target="_blank" rel="noopener">Mix Vale</a> · Imagem ilustrativa</span>
+</div>
+</article>
+<div class="lateral">
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pelourinho%20%C3%A0%20noite.%20Foto%20Rita%20Barreto%20-%20Setur%20(8636299844).jpg?width=800" alt="Pelourinho iluminado à noite">
+<div class="txt">
+<span class="chapeu">Salvador · Cultura</span>
+<h3>Natal de Salvador começa com luzes e desfile no Centro Histórico</h3>
+<p>A programação foi aberta na noite de quinta (10), com o acendimento das luzes e um corredor iluminado de mais de 400 metros. As atrações são gratuitas e seguem até janeiro.</p>
+<span class="fonte">Fonte: <a href="https://aloalobahia.com/noticias/2026/12/10/salvador-inaugura-decoracao-de-natal-com-corredor-de-luzes-de-mais-de-400-metros-e-atracoes-ate-janeiro-confira-a-programacao/" target="_blank" rel="noopener">Alô Alô Bahia</a></span>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Arena%20Fonte%20Nova%20-%201.jpg?width=800" alt="Arena Fonte Nova, em Salvador">
+<div class="txt">
+<span class="chapeu">Futebol · Bahia</span>
+<h3>Bahia vence o Atlético-MG e garante vaga na fase de grupos da Libertadores</h3>
+<span class="fonte">Fonte: <a href="https://futebolbaiano.com.br/2026/12/bahia-vence-o-atletico-mg-e-garante-vaga-na-fase-de-grupos-da-libertadores.html" target="_blank" rel="noopener">Futebol Baiano</a></span>
+</div>
+</article>
+</div>
+</section>
+
+<section class="secao" id="aovivo">
+<h2><span class="pulso"></span>Ao vivo · Tarraqueta News</h2>
+<div class="aovivo">
+<div class="video"><iframe src="https://www.youtube.com/embed/live_stream?channel=UCEi42DBy-1_M5Iw3wDg_G1w" title="Tarraqueta News ao vivo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<div class="card"><div class="txt">
+<span class="chapeu">Transmissões e entrevistas</span>
+<h3>Assista à Tarraqueta News</h3>
+<p>Quando houver transmissão ao vivo no nosso canal do YouTube, ela aparece aqui. Fora do horário, veja os vídeos e entrevistas no canal.</p>
+<div class="redes">
+<a class="yt" href="https://www.youtube.com/@tvtarraqueta" target="_blank" rel="noopener">▶ YouTube</a>
+<a class="ig" href="https://www.instagram.com/tvtarraqueta/" target="_blank" rel="noopener">◎ Instagram</a>
+<a class="tk" href="https://www.tiktok.com/@tvtarraqueta" target="_blank" rel="noopener">♪ TikTok</a>
+</div>
+<p class="fonte">Siga: @tvtarraqueta</p>
+</div></div>
+</div>
+</section>
+
+<section class="secao" id="bahia">
+<h2>Bahia e Política</h2>
+<div class="grade dois">
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Posse%20do%20Governador%20Jer%C3%B4nimo%20(52600237278).jpg?width=900" alt="Governador Jerônimo Rodrigues">
+<div class="txt">
+<span class="chapeu">Governo da Bahia</span>
+<h3>Jerônimo descarta privatizar Bahiagás e Embasa</h3>
+<p>O governador Jerônimo Rodrigues afirmou que não pretende privatizar a Bahiagás nem a Embasa, empresa de água e saneamento do estado.</p>
+<span class="fonte">Fonte: <a href="https://bahia.ba/" target="_blank" rel="noopener">bahia.ba</a></span>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Apr2024.%20Elevador%20Lacerda%2C%20Salvador%2C%20Brazil%2002.jpg?width=900" alt="Elevador Lacerda e a Baía de Todos-os-Santos">
+<div class="txt">
+<span class="chapeu">Assembleia Legislativa</span>
+<h3>ALBA autoriza governo a contratar empréstimo de mais de R$ 131 milhões</h3>
+<p>A Assembleia Legislativa da Bahia aprovou, no dia 1º de dezembro, o projeto que autoriza o governo estadual a contratar o financiamento.</p>
+<span class="fonte">Fonte: <a href="https://www.al.ba.gov.br/midia-center" target="_blank" rel="noopener">Assembleia Legislativa da Bahia</a></span>
+</div>
+</article>
+</div>
+</section>
+
+<section class="secao" id="futebol">
+<h2>Futebol</h2>
+<div class="grade">
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Arena%20Fonte%20Nova%202020%2002.jpg?width=800" alt="Arena Fonte Nova">
+<div class="txt">
+<span class="chapeu">Bahia</span>
+<h3>Tricolor termina o Brasileirão em 5º e vai à Libertadores</h3>
+<p>Com vitória por 2 a 1 sobre o Atlético-MG na Fonte Nova, o Bahia fechou a Série A com 60 pontos e garantiu vaga direta na fase de grupos pela terceira temporada seguida.</p>
+<span class="fonte">Fonte: <a href="https://futebolbaiano.com.br/2026/12/bahia-vence-o-atletico-mg-e-garante-vaga-na-fase-de-grupos-da-libertadores.html" target="_blank" rel="noopener">Futebol Baiano</a></span>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Est%C3%A1dio%20Barrad%C3%A3o%20-%20Esporte%20Clube%20Vit%C3%B3ria%201.jpg?width=800" alt="Estádio Barradão, do Vitória">
+<div class="txt">
+<span class="chapeu">Vitória</span>
+<h3>Vitória anuncia Michel Alves como novo diretor de futebol</h3>
+<p>O clube rubro-negro apresentou o novo dirigente nesta quarta (9) e prioriza o pagamento de dívidas antes de reforçar o elenco para 2027.</p>
+<span class="fonte">Fonte: <a href="https://www.bahianoticias.com.br/esportes/vitoria" target="_blank" rel="noopener">BN Esportes</a></span>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Est%C3%A1dio%20Barrad%C3%A3o%20-%20Esporte%20Clube%20Vit%C3%B3ria%207.jpg?width=800" alt="Arquibancada do Barradão">
+<div class="txt">
+<span class="chapeu">Ranking CBF</span>
+<h3>Bahia entra no top-8 do ranking da CBF; Vitória sobe três posições</h3>
+<p>Os dois clubes também entram direto na 5ª fase da Copa do Brasil de 2027.</p>
+<span class="fonte">Fonte: <a href="https://futebolbaiano.com.br/2026/12/bahia-sobe-no-ranking-da-cbf-e-entra-no-top-8-vitoria-ganha-tres-posicoes.html" target="_blank" rel="noopener">Futebol Baiano</a></span>
+</div>
+</article>
+</div>
+</section>
+
+<section class="secao" id="comunidades">
+<h2>Comunidades</h2>
+<div class="grade dois">
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Trem%20do%20Sub%C3%BArbio%20Ferrovi%C3%A1rio%20de%20Salvador.jpg?width=900" alt="Subúrbio Ferroviário de Salvador (imagem ilustrativa)">
+<div class="txt">
+<span class="chapeu">Subúrbio</span>
+<h3>Prefeitura entrega 28 ônibus novos para bairros do Subúrbio</h3>
+<p>Os veículos vão atender linhas dos bairros do Subúrbio Ferroviário e os terminais de transbordo da região.</p>
+<span class="fonte">Fonte: <a href="https://suburbioonline.com/prefeitura-entrega-28-onibus-novos-para-atender-bairros-do-suburbio-e-terminais-de-transbordo-2/" target="_blank" rel="noopener">Subúrbio Online</a> · Imagem ilustrativa</span>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Terreiro%20do%20Bate%20Folha.jpg?width=900" alt="Terreiro de candomblé em Salvador (imagem ilustrativa)">
+<div class="txt">
+<span class="chapeu">Cajazeiras</span>
+<h3>Cajazeiras XI pode ser o bairro com mais terreiros de Salvador</h3>
+<p>Levantamento da Secretaria de Reparação contou 80 registros de terreiros em Cajazeiras XI. Paripe, no Subúrbio, aparece em seguida, com 76.</p>
+<span class="fonte">Fonte: <a href="https://www.bahianoticias.com.br/noticia/323027-com-80-registros-cajazeiras-xi-pode-ser-bairro-com-maior-presenca-de-terreiros-em-salvador" target="_blank" rel="noopener">Bahia Notícias</a> · Imagem ilustrativa</span>
+</div>
+</article>
+</div>
+</section>
+
+<section class="secao" id="entretenimento">
+<h2>Entretenimento</h2>
+<div class="grade dois">
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sangalo%202007.jpg?width=900" alt="Ivete Sangalo em show (foto de arquivo)">
+<div class="txt">
+<span class="chapeu">Shows</span>
+<h3>Ivete Sangalo, Liniker e Maria Rita estão entre os shows de dezembro em Salvador</h3>
+<p>A agenda do mês reúne grandes nomes da música brasileira em palcos como a Concha Acústica e a Arena Fonte Nova. Confira datas e ingressos antes de sair.</p>
+<span class="fonte">Fonte: <a href="https://aloalobahia.com/noticias/2026/11/25/salvador-tera-shows-de-ivete-sangalo-liniker-e-maria-rita-em-dezembro-veja-programacao/" target="_blank" rel="noopener">Alô Alô Bahia</a> · Foto de arquivo</span>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gaby%20Amarantos%20-%20Concha%20Ac%C3%BAstica%20do%20TCA%20(7990653354).jpg?width=900" alt="Show na Concha Acústica do Teatro Castro Alves (foto de arquivo)">
+<div class="txt">
+<span class="chapeu">Verão</span>
+<h3>Timbalada faz ensaios no Candeal e Virada Salvador fecha o ano</h3>
+<p>Os ensaios da Timbalada estão marcados para 6 e 20 de dezembro. O Festival Virada Salvador vai de 30 de dezembro a 3 de janeiro, na Boca do Rio.</p>
+<span class="fonte">Fonte: <a href="https://voyagevoyage.com.br/salvador-em-dezembro/" target="_blank" rel="noopener">Voyage Voyage</a> · Foto de arquivo</span>
+</div>
+</article>
+</div>
+</section>
+
+<section class="secao" id="brasil">
+<h2>Brasil</h2>
+<div class="grade dois">
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sede%20do%20Tribunal%20Superior%20Eleitoral%2C%20em%20Bras%C3%ADlia.jpg?width=900" alt="Sede do Tribunal Superior Eleitoral, em Brasília">
+<div class="txt">
+<span class="chapeu">Política nacional</span>
+<h3>Lula e Alckmin são diplomados pelo TSE</h3>
+<p>Reeleitos, o presidente Lula e o vice Geraldo Alckmin receberam o diploma do Tribunal Superior Eleitoral nesta quinta-feira (10), etapa que antecede a posse.</p>
+<span class="fonte">Fonte: <a href="https://tvbrasil.ebc.com.br/reporter-brasil/2026/12/reporter-brasil-de-10-de-dezembro-de-2026-assista-na-integra" target="_blank" rel="noopener">TV Brasil</a></span>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edif%C3%ADcio%20sede%20do%20Banco%20Central%20do%20Brasil%20(16607833736).jpg?width=900" alt="Sede do Banco Central do Brasil">
+<div class="txt">
+<span class="chapeu">Economia</span>
+<h3>Copom mantém a Selic em 13,75% ao ano</h3>
+<p>A decisão do Banco Central foi criticada por entidades do setor produtivo e por centrais sindicais.</p>
+<span class="fonte">Fonte: <a href="https://tvbrasil.ebc.com.br/reporter-brasil/2026/12/reporter-brasil-de-10-de-dezembro-de-2026-assista-na-integra" target="_blank" rel="noopener">TV Brasil</a></span>
+</div>
+</article>
+</div>
+</section>
+
+<section class="secao" id="mundo">
+<h2>Mundo</h2>
+<div class="grade dois">
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Asunci%C3%B3n%20Paraguay.jpg?width=900" alt="Vista de Assunção, no Paraguai">
+<div class="txt">
+<span class="chapeu">Paraguai</span>
+<h3>Paraguai decreta emergência após tempestade com ao menos 11 mortos</h3>
+<p>A situação de emergência vale por 30 dias em Assunção e em cinco departamentos do país.</p>
+<span class="fonte">Fonte: <a href="https://tvbrasil.ebc.com.br/reporter-brasil/2026/12/reporter-brasil-de-10-de-dezembro-de-2026-assista-na-integra" target="_blank" rel="noopener">TV Brasil</a></span>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Eccles%20Building%20(26088200676).jpg?width=900" alt="Sede do Federal Reserve, em Washington">
+<div class="txt">
+<span class="chapeu">Estados Unidos</span>
+<h3>Fed sobe juros para a faixa de 4% a 4,25%</h3>
+<p>O banco central americano elevou a taxa em 0,25 ponto e sinalizou mais duas altas em 2027.</p>
+<span class="fonte">Fonte: <a href="https://tvbrasil.ebc.com.br/reporter-brasil/2026/12/reporter-brasil-de-10-de-dezembro-de-2026-assista-na-integra" target="_blank" rel="noopener">TV Brasil</a></span>
+</div>
+</article>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<div class="logo"><img src="logo-tarraqueta.webp" alt="Logo Tarraqueta News" style="border-radius:10px;width:120px;height:94px"><div><b>TARRAQUETA NEWS</b></div></div>
+<p>Tarraqueta News · Notícias e entrevistas de Salvador, da Bahia, do Brasil e do mundo.</p>
+<p>Siga a Tarraqueta News: <a href="https://www.youtube.com/@tvtarraqueta" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.instagram.com/tvtarraqueta/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@tvtarraqueta" target="_blank" rel="noopener">TikTok</a> — @tvtarraqueta</p>
+<p>Os textos são resumos produzidos pela redação a partir das fontes indicadas em cada notícia.</p>
+<p class="creditos">Fotos: Wikimedia Commons — Governo da Bahia (CC BY 2.0); Rita Barreto/Setur (CC BY-SA 2.0); Ajmcbarreto (CC BY-SA 4.0); JonasBR (CC BY-SA 4.0); Jaorge (CC BY-SA 4.0); Neusa Cadore (CC BY 2.0); Ridiculopathy (CC0); Alexandresena (CC BY-SA 4.0); Senado Federal (CC BY 2.0); autor desconhecido (CC BY-SA 4.0); Federal Reserve (domínio público); mari_aquino (CC BY-SA 2.0); Terreiro do Bate Folha (CC BY-SA 4.0); Maria Regina de Souza (CC BY-SA 4.0); Clarissa Pacheco (CC BY 2.0).</p>
+<p class="creditos">© 2026 Tarraqueta News</p>
+</div></footer>
+</body>
+</html>
