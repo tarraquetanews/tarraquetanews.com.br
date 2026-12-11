@@ -26,7 +26,7 @@ nav .wrap{display:flex;gap:4px;overflow-x:auto}
 nav a{color:#fff;font:bold 14px Arial,Helvetica,sans-serif;text-transform:uppercase;padding:12px 14px;white-space:nowrap}
 nav a:hover{background:var(--vermelho)}
 main{padding:24px 0 40px}
-.capa{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+.capa{display:grid;grid-template-columns:2fr 1fr;gap:32px}
 .card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08);display:flex;flex-direction:column}
 .card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#ccd;transition:transform .35s}.card:hover img{transform:scale(1.04)}
 .card .txt{padding:14px 16px 16px}
@@ -53,7 +53,7 @@ main{padding:24px 0 40px}
 footer{background:var(--azul);color:#dfe6f2;font:13px/1.6 Arial,Helvetica,sans-serif;padding:28px 0}
 footer .logo b{color:#fff}
 footer a{text-decoration:underline}
-.creditos{margin-top:14px;font-size:12px;color:#b8c3d6}.topo-aovivo{margin:0 0 20px}.anuncio{display:flex;align-items:center;gap:20px;flex-wrap:wrap;position:relative;background:repeating-linear-gradient(135deg,#fff8dc 0 14px,#fff3c4 14px 28px);border:2px dashed var(--amarelo);border-radius:6px;padding:22px 24px;margin:0 0 24px;font-family:Arial,Helvetica,sans-serif}.anuncio div{flex:1;min-width:220px}.anuncio b{display:block;font:900 30px/1.1 Arial Black,Arial,sans-serif;color:var(--azul)}.anuncio p{margin:6px 0 0;color:#444}.anuncio a{background:var(--vermelho);color:#fff;font-weight:bold;padding:12px 20px;border-radius:24px}.anuncio a:hover{background:var(--azul)}.selo-pub{position:absolute;top:6px;right:10px;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#8a7a40}.anuncio.vertical{flex-direction:column;align-items:flex-start;margin:0;min-height:220px;justify-content:center}.anuncio.vertical div{min-width:0;flex:none}
+.creditos{margin-top:14px;font-size:12px;color:#b8c3d6}.topo-aovivo{margin:0 0 20px}.anuncio{display:flex;align-items:center;gap:20px;flex-wrap:wrap;position:relative;background:repeating-linear-gradient(135deg,#fff8dc 0 14px,#fff3c4 14px 28px);border:2px dashed var(--amarelo);border-radius:6px;padding:22px 24px;margin:0 0 24px;font-family:Arial,Helvetica,sans-serif}.anuncio div{flex:1;min-width:220px}.anuncio b{display:block;font:900 30px/1.1 Arial Black,Arial,sans-serif;color:var(--azul)}.anuncio p{margin:6px 0 0;color:#444}.anuncio a{background:var(--vermelho);color:#fff;font-weight:bold;padding:12px 20px;border-radius:24px}.anuncio a:hover{background:var(--azul)}.selo-pub{position:absolute;top:6px;right:10px;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#8a7a40}.anuncio.vertical{flex-direction:column;align-items:flex-start;margin:0;min-height:220px;justify-content:center}.anuncio.vertical div{min-width:0;flex:none}.aovivo-lateral{background:#fff;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.08);padding:14px;align-self:start}.aovivo-lateral h2{font:900 17px Arial Black,Arial,Helvetica,sans-serif;text-transform:uppercase;color:var(--azul);border-left:5px solid var(--vermelho);padding-left:8px;margin:0 0 10px}.aovivo-lateral .fonte{margin:8px 0 0}.aovivo-lateral .redes{margin:10px 0 0;gap:6px}.aovivo-lateral .redes a{font-size:12px;padding:7px 11px}.capa+.anuncio{margin:36px 0 0}.lateral{align-content:start}
 @media (max-width:860px){.aovivo,.capa,.grade,.grade.dois{grid-template-columns:1fr}.card h2{font-size:24px}.logo b{font-size:20px}header .logoimg{width:110px;height:86px}.logo small{font-size:11px}}
 </style>
 </head>
@@ -70,24 +70,7 @@ footer a{text-decoration:underline}
 </div></nav>
 
 <main class="wrap">
-<section class="secao topo-aovivo" id="aovivo">
-<h2><span class="pulso"></span>Ao vivo · TV Tarraqueta</h2>
-<div class="aovivo">
-<div class="video"><iframe src="https://www.youtube.com/embed/live_stream?channel=UCEi42DBy-1_M5Iw3wDg_G1w" title="TV Tarraqueta ao vivo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-<div class="card"><div class="txt">
-<span class="chapeu">Transmissões e entrevistas</span>
-<h3>Assista à TV Tarraqueta</h3>
-<p>Quando houver transmissão ao vivo no nosso canal do YouTube, ela aparece aqui. Fora do horário, veja os vídeos e entrevistas no canal.</p>
-<div class="redes">
-<a class="yt" href="https://www.youtube.com/@tvtarraqueta" target="_blank" rel="noopener">▶ YouTube</a>
-<a class="ig" href="https://www.instagram.com/tvtarraqueta/" target="_blank" rel="noopener">◎ Instagram</a>
-<a class="tk" href="https://www.tiktok.com/@tvtarraqueta" target="_blank" rel="noopener">♪ TikTok</a>
-</div>
-<p class="fonte">Siga: @tvtarraqueta</p>
-</div></div>
-</div>
-</section>
-<aside class="anuncio" aria-label="Espaço publicitário"><span class="selo-pub">Publicidade</span><div><b>ANUNCIE AQUI</b><p>Sua marca vista por quem acompanha a Tarraqueta News e a TV Tarraqueta.</p></div><a href="https://www.instagram.com/tvtarraqueta/" target="_blank" rel="noopener">Fale com a gente</a></aside><section class="capa" id="salvador">
+<section class="capa" id="salvador">
 <div class="principal">
 <article class="card">
 <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Viaturas%20da%20Pol%C3%ADcia%20Civil%20da%20Bahia.jpg?width=1200" alt="Viaturas da Polícia Civil da Bahia (foto de arquivo)">
@@ -114,7 +97,7 @@ footer a{text-decoration:underline}
 </div>
 </article>
 </div>
-<div class="lateral"><aside class="anuncio vertical" aria-label="Espaço publicitário"><span class="selo-pub">Publicidade</span><div><b>ANUNCIE AQUI</b><p>Espaço disponível para o seu comércio ou empresa.</p></div><a href="https://www.instagram.com/tvtarraqueta/" target="_blank" rel="noopener">Quero anunciar</a></aside>
+<div class="lateral"><section class="aovivo-lateral" id="aovivo"><h2><span class="pulso"></span>Ao vivo · TV Tarraqueta</h2><div class="video"><iframe src="https://www.youtube.com/embed/live_stream?channel=UCEi42DBy-1_M5Iw3wDg_G1w" title="TV Tarraqueta ao vivo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><p class="fonte">Quando a TV Tarraqueta estiver ao vivo, a transmissão aparece aqui.</p><div class="redes"><a class="yt" href="https://www.youtube.com/@tvtarraqueta" target="_blank" rel="noopener">▶ YouTube</a><a class="ig" href="https://www.instagram.com/tvtarraqueta/" target="_blank" rel="noopener">◎ Instagram</a><a class="tk" href="https://www.tiktok.com/@tvtarraqueta" target="_blank" rel="noopener">♪ TikTok</a></div></section><aside class="anuncio vertical" aria-label="Espaço publicitário"><span class="selo-pub">Publicidade</span><div><b>ANUNCIE AQUI</b><p>Espaço disponível para o seu comércio ou empresa.</p></div><a href="https://www.instagram.com/tvtarraqueta/" target="_blank" rel="noopener">Quero anunciar</a></aside>
 <article class="card">
 <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Papai%20noel%20Salvador%20Bahia%202009.jpg?width=800" alt="Decoração de Natal com Papai Noel em Salvador (foto de arquivo)">
 <div class="txt">
@@ -135,7 +118,7 @@ footer a{text-decoration:underline}
 </div>
 </section>
 
-<section class="secao" id="bahia">
+<aside class="anuncio" aria-label="Espaço publicitário"><span class="selo-pub">Publicidade</span><div><b>ANUNCIE AQUI</b><p>Sua marca vista por quem acompanha a Tarraqueta News e a TV Tarraqueta.</p></div><a href="https://www.instagram.com/tvtarraqueta/" target="_blank" rel="noopener">Fale com a gente</a></aside><section class="secao" id="bahia">
 <h2>Bahia e Política</h2>
 <div class="grade dois">
 <article class="card">
