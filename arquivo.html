@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matérias anteriores – Tarraqueta News</title>
+<meta name="description" content="Tarraqueta News: notícias de Salvador, Bahia, Brasil e do mundo. Política, futebol e entrevistas.">
+<style>
+:root{--azul:#1b3a6b;--vermelho:#e8383d;--logo:#fd5454;--amarelo:#ffc629;--texto:#1a1a1a;--cinza:#5f6670;--linha:#e3e6ea;--fundo:#f4f5f7}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--texto);background:var(--fundo);line-height:1.55}
+a{color:inherit;text-decoration:none}
+a:hover h2,a:hover h3{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.topo{background:var(--azul);color:#fff;font:13px/1.4 Arial,Helvetica,sans-serif}
+.topo .wrap{display:flex;justify-content:space-between;padding:6px 16px}
+header{background:var(--logo);border-bottom:5px solid var(--amarelo)}
+header .wrap{display:flex;align-items:center;gap:16px;padding:6px 16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:14px}
+.logoimg{width:150px;height:118px;flex:none;display:block;background:var(--logo) url(data:image/webp;base64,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) center/contain no-repeat}
+footer .logoimg{width:120px;height:94px;border-radius:10px;background-color:var(--logo)}
+.logo b{display:block;font:900 30px/1.05 Arial Black,Arial,Helvetica,sans-serif;letter-spacing:-.5px;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.18)}
+.logo small{display:block;font:bold 13px Arial,Helvetica,sans-serif;color:#fff8d6;letter-spacing:1px;text-transform:uppercase;margin-top:6px}
+nav{background:var(--azul)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto}
+nav a{color:#fff;font:bold 14px Arial,Helvetica,sans-serif;text-transform:uppercase;padding:12px 14px;white-space:nowrap}
+nav a:hover{background:var(--vermelho)}
+main{padding:24px 0 40px}
+.capa{display:grid;grid-template-columns:2fr 1fr;gap:32px}
+.card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#ccd;transition:transform .35s}.card:hover img{transform:scale(1.04)}
+.card .txt{padding:14px 16px 16px}
+.chapeu{display:inline-block;font:bold 12px Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:1px;color:var(--vermelho);margin-bottom:6px}
+.card h2{font-size:30px;line-height:1.15;margin:0 0 10px}
+.card h3{font-size:19px;line-height:1.25;margin:0 0 8px}
+.card p{margin:0 0 10px;color:#333}
+.fonte{font:12px Arial,Helvetica,sans-serif;color:var(--cinza)}
+.fonte a{color:var(--azul);text-decoration:underline}
+.lateral{display:grid;gap:20px}.principal{display:grid;gap:20px;align-content:start}.principal .secao{margin-top:0}
+.secao{margin-top:36px}
+.secao>h2{font:900 22px Arial Black,Arial,Helvetica,sans-serif;text-transform:uppercase;color:var(--azul);border-left:6px solid var(--vermelho);padding-left:10px;margin:0 0 16px}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grade.dois{grid-template-columns:repeat(2,1fr)}
+.aovivo{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+.video{position:relative;aspect-ratio:16/9;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.redes{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.redes a{font:bold 14px Arial,Helvetica,sans-serif;color:#fff;padding:9px 14px;border-radius:20px}
+.redes .yt{background:#e62117}.redes .ig{background:#c13584}.redes .tk{background:#111}
+.pulso{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--vermelho);margin-right:8px;vertical-align:middle;animation:p 1.4s infinite}
+@keyframes p{50%{opacity:.25}}
+.topo a{margin-left:12px;text-decoration:underline}
+footer{background:var(--azul);color:#dfe6f2;font:13px/1.6 Arial,Helvetica,sans-serif;padding:28px 0}
+footer .logo b{color:#fff}
+footer a{text-decoration:underline}
+.creditos{margin-top:14px;font-size:12px;color:#b8c3d6}.topo-aovivo{margin:0 0 20px}.anuncio{display:flex;align-items:center;gap:20px;flex-wrap:wrap;position:relative;background:repeating-linear-gradient(135deg,#fff8dc 0 14px,#fff3c4 14px 28px);border:2px dashed var(--amarelo);border-radius:6px;padding:22px 24px;margin:0 0 24px;font-family:Arial,Helvetica,sans-serif}.anuncio div{flex:1;min-width:220px}.anuncio b{display:block;font:900 30px/1.1 Arial Black,Arial,sans-serif;color:var(--azul)}.anuncio p{margin:6px 0 0;color:#444}.anuncio a{background:var(--vermelho);color:#fff;font-weight:bold;padding:12px 20px;border-radius:24px}.anuncio a:hover{background:var(--azul)}.selo-pub{position:absolute;top:6px;right:10px;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#8a7a40}.anuncio.vertical{flex-direction:column;align-items:flex-start;margin:0;min-height:220px;justify-content:center}.anuncio.vertical div{min-width:0;flex:none}.aovivo-lateral{background:#fff;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.08);padding:14px;align-self:start}.aovivo-lateral h2{font:900 17px Arial Black,Arial,Helvetica,sans-serif;text-transform:uppercase;color:var(--azul);border-left:5px solid var(--vermelho);padding-left:8px;margin:0 0 10px}.aovivo-lateral .fonte{margin:8px 0 0}.aovivo-lateral .redes{margin:10px 0 0;gap:6px}.aovivo-lateral .redes a{font-size:12px;padding:7px 11px}.capa+.anuncio{margin:36px 0 0}.lateral{align-content:start}.faixa-topo{display:grid;grid-template-columns:3fr 2fr;gap:24px;margin:0 0 24px}.faixa-topo .aovivo-lateral{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:16px;align-items:center}.anuncio.compacto{margin:0;padding:16px 20px;flex-direction:column;align-items:flex-start;justify-content:center;gap:10px}.anuncio.compacto div{flex:none;min-width:0}.anuncio.compacto b{font-size:22px}.anuncio.compacto a{padding:9px 16px;font-size:14px}@media (max-width:860px){.faixa-topo,.faixa-topo .aovivo-lateral{grid-template-columns:1fr}}
+@media (max-width:860px){.aovivo,.capa,.grade,.grade.dois{grid-template-columns:1fr}.card h2{font-size:24px}.logo b{font-size:20px}header .logoimg{width:110px;height:86px}.logo small{font-size:11px}}
+.card .video-materia{width:100%;max-width:400px;aspect-ratio:9/16;display:block;margin:14px auto 6px;background:#000;border-radius:10px}details.mais{margin-top:10px}details.mais summary{display:inline-block;cursor:pointer;list-style:none;background:var(--vermelho);color:#fff;font-weight:700;font-size:.9rem;padding:7px 16px;border-radius:20px;user-select:none}details.mais summary::-webkit-details-marker{display:none}details.mais summary:hover{background:var(--azul)}details.mais .fechar,details.mais[open] .abrir{display:none}details.mais[open] .fechar{display:inline}details.mais[open] summary{background:var(--cinza);margin-bottom:8px}nav a.arquivo{color:var(--amarelo)}.arquivo-intro{margin:0 0 24px;color:var(--cinza)}</style>
+</head>
+<body>
+<div class="topo"><div class="wrap"><span>Salvador, Bahia</span><span>Sexta-feira, 11 de dezembro de 2026 <a href="https://www.youtube.com/@tvtarraqueta" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/tvtarraqueta/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@tvtarraqueta" target="_blank" rel="noopener">TikTok</a></span></div></div>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="Tarraqueta News - página inicial">
+<span class="logoimg" role="img" aria-label="Logo Tarraqueta News"></span>
+<div><b>TARRAQUETA NEWS</b><small>Site de notícias e entrevistas que deixa você bem informado</small></div>
+</a>
+</div></header>
+<nav><div class="wrap">
+<a href="index.html#aovivo">● Ao vivo</a><a href="index.html#salvador">Salvador</a><a href="index.html#bahia">Bahia e Política</a><a href="index.html#futebol">Futebol</a><a href="index.html#comunidades">Comunidades</a><a href="index.html#entretenimento">Entretenimento</a><a href="index.html#brasil">Brasil</a><a href="index.html#mundo">Mundo</a><a class="arquivo" href="arquivo.html">Matérias anteriores</a>
+</div></nav>
+
+<main class="wrap"><section class="secao" id="arquivo"><h2>Matérias anteriores</h2><p class="arquivo-intro">Aqui ficam guardadas as matérias que já saíram da página inicial do Tarraqueta News. As mais recentes aparecem primeiro.</p>
+<!--ARQUIVO-NOVAS-->
+<h3 class="data-arquivo">Até 11 de dezembro de 2026</h3>
+<div class="grade">
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Papai%20noel%20Salvador%20Bahia%202009.jpg?width=800" alt="Decoração de Natal com Papai Noel em Salvador (foto de arquivo)">
+<div class="txt">
+<span class="chapeu">Salvador · Cultura</span>
+<h3>Natal de Salvador começa com luzes e desfile no Centro Histórico</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>A programação foi aberta na noite de quinta (10), com o acendimento das luzes e um corredor iluminado de mais de 400 metros. As atrações são gratuitas e seguem até janeiro.</p>
+<span class="fonte">Fonte: <a href="https://aloalobahia.com/noticias/2026/12/10/salvador-inaugura-decoracao-de-natal-com-corredor-de-luzes-de-mais-de-400-metros-e-atracoes-ate-janeiro-confira-a-programacao/" target="_blank" rel="noopener">Alô Alô Bahia</a></span></details>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Brasil%20x%20It%C3%A1lia%20-%20Arena%20fonte%20Nova%20(9110806798).jpg?width=800" alt="Torcedor com a bandeira do Esporte Clube Bahia (foto de arquivo)">
+<div class="txt">
+<span class="chapeu">Futebol · Bahia</span>
+<h3>Bahia vence o Atlético-MG e garante vaga na fase de grupos da Libertadores</h3>
+<span class="fonte">Fonte: <a href="https://futebolbaiano.com.br/2026/12/bahia-vence-o-atletico-mg-e-garante-vaga-na-fase-de-grupos-da-libertadores.html" target="_blank" rel="noopener">Futebol Baiano</a></span>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Posse%20do%20Governador%20Jer%C3%B4nimo%20(52600237278).jpg?width=900" alt="Governador Jerônimo Rodrigues">
+<div class="txt">
+<span class="chapeu">Governo da Bahia</span>
+<h3>Jerônimo descarta privatizar Bahiagás e Embasa</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>O governador Jerônimo Rodrigues afirmou que não pretende privatizar a Bahiagás nem a Embasa, empresa de água e saneamento do estado.</p>
+<span class="fonte">Fonte: <a href="https://bahia.ba/" target="_blank" rel="noopener">bahia.ba</a></span></details>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/04.02.2020-%201%C2%AA%20Sess%C3%A3o%20ordin%C3%A1ria%20do%20ano%20da%20Assembleia%20Legislativa%20da%20Bahia%20(ALBA).jpg?width=900" alt="Sessão no plenário da Assembleia Legislativa da Bahia (foto de arquivo)">
+<div class="txt">
+<span class="chapeu">Assembleia Legislativa</span>
+<h3>ALBA autoriza governo a contratar empréstimo de mais de R$ 131 milhões</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>A Assembleia Legislativa da Bahia aprovou, no dia 1º de dezembro, o projeto que autoriza o governo estadual a contratar o financiamento.</p>
+<span class="fonte">Fonte: <a href="https://www.al.ba.gov.br/midia-center" target="_blank" rel="noopener">Assembleia Legislativa da Bahia</a></span></details>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Arena%20Fonte%20Nova%20-%203.jpg?width=800" alt="Arena Fonte Nova, casa do Bahia">
+<div class="txt">
+<span class="chapeu">Bahia</span>
+<h3>Tricolor termina o Brasileirão em 5º e vai à Libertadores</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>Com vitória por 2 a 1 sobre o Atlético-MG na Fonte Nova, o Bahia fechou a Série A com 60 pontos e garantiu vaga direta na fase de grupos pela terceira temporada seguida.</p>
+<span class="fonte">Fonte: <a href="https://futebolbaiano.com.br/2026/12/bahia-vence-o-atletico-mg-e-garante-vaga-na-fase-de-grupos-da-libertadores.html" target="_blank" rel="noopener">Futebol Baiano</a></span></details>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Est%C3%A1dio%20Barrad%C3%A3o%20-%20Esporte%20Clube%20Vit%C3%B3ria%201.jpg?width=800" alt="Estádio Barradão, do Vitória">
+<div class="txt">
+<span class="chapeu">Vitória</span>
+<h3>Vitória anuncia Michel Alves como novo diretor de futebol</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>O clube rubro-negro apresentou o novo dirigente nesta quarta (9) e prioriza o pagamento de dívidas antes de reforçar o elenco para 2027.</p>
+<span class="fonte">Fonte: <a href="https://www.bahianoticias.com.br/esportes/vitoria" target="_blank" rel="noopener">BN Esportes</a></span></details>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/12.11.2025%20-%20Trof%C3%A9u%20Copa%20do%20Brasil%20-%20Flamengo.jpg?width=800" alt="Troféu da Copa do Brasil (foto de arquivo)">
+<div class="txt">
+<span class="chapeu">Ranking CBF</span>
+<h3>Bahia entra no top-8 do ranking da CBF; Vitória sobe três posições</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>Os dois clubes também entram direto na 5ª fase da Copa do Brasil de 2027.</p>
+<span class="fonte">Fonte: <a href="https://futebolbaiano.com.br/2026/12/bahia-sobe-no-ranking-da-cbf-e-entra-no-top-8-vitoria-ganha-tres-posicoes.html" target="_blank" rel="noopener">Futebol Baiano</a></span></details>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Inmetro%20verifica%20acessibilidade%20no%20transporte%20coletivo%20de%20Salvador.jpg?width=900" alt="Ônibus do transporte coletivo de Salvador (foto de arquivo)">
+<div class="txt">
+<span class="chapeu">Subúrbio</span>
+<h3>Prefeitura entrega 28 ônibus novos para bairros do Subúrbio</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>Os veículos vão atender linhas dos bairros do Subúrbio Ferroviário e os terminais de transbordo da região.</p>
+<span class="fonte">Fonte: <a href="https://suburbioonline.com/prefeitura-entrega-28-onibus-novos-para-atender-bairros-do-suburbio-e-terminais-de-transbordo-2/" target="_blank" rel="noopener">Subúrbio Online</a> · Foto de arquivo</span></details>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Terreiro%20do%20Bate%20Folha.jpg?width=900" alt="Terreiro de candomblé em Salvador (imagem ilustrativa)">
+<div class="txt">
+<span class="chapeu">Cajazeiras</span>
+<h3>Cajazeiras XI pode ser o bairro com mais terreiros de Salvador</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>Levantamento da Secretaria de Reparação contou 80 registros de terreiros em Cajazeiras XI. Paripe, no Subúrbio, aparece em seguida, com 76.</p>
+<span class="fonte">Fonte: <a href="https://www.bahianoticias.com.br/noticia/323027-com-80-registros-cajazeiras-xi-pode-ser-bairro-com-maior-presenca-de-terreiros-em-salvador" target="_blank" rel="noopener">Bahia Notícias</a> · Imagem ilustrativa</span></details>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ivete%20no%20Festival%20de%20Ver%C3%A3o%202010.jpg?width=900" alt="Ivete Sangalo em show em Salvador (foto de arquivo)">
+<div class="txt">
+<span class="chapeu">Shows</span>
+<h3>Ivete Sangalo, Liniker e Maria Rita estão entre os shows de dezembro em Salvador</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>A agenda do mês reúne grandes nomes da música brasileira em palcos como a Concha Acústica e a Arena Fonte Nova. Confira datas e ingressos antes de sair.</p>
+<span class="fonte">Fonte: <a href="https://aloalobahia.com/noticias/2026/11/25/salvador-tera-shows-de-ivete-sangalo-liniker-e-maria-rita-em-dezembro-veja-programacao/" target="_blank" rel="noopener">Alô Alô Bahia</a> · Foto de arquivo</span></details>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Timbalada%2C%20Bahia%2C%202008%20(MG%203118).jpg?width=900" alt="Show da Timbalada (foto de arquivo)">
+<div class="txt">
+<span class="chapeu">Verão</span>
+<h3>Timbalada faz ensaios no Candeal e Virada Salvador fecha o ano</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>Os ensaios da Timbalada estão marcados para 6 e 20 de dezembro. O Festival Virada Salvador vai de 30 de dezembro a 3 de janeiro, na Boca do Rio.</p>
+<span class="fonte">Fonte: <a href="https://voyagevoyage.com.br/salvador-em-dezembro/" target="_blank" rel="noopener">Voyage Voyage</a> · Foto de arquivo</span></details>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cerim%C3%B4nia%20de%20diploma%C3%A7%C3%A3o%20de%20Luiz%20In%C3%A1cio%20Lula%20da%20Silva%20e%20Geraldo%20Alckmin%20como%20presidente%20e%20Vice-Presidente%20da%20Rep%C3%BAblica%20-%2012%2012%202022%20(52559804396).jpg?width=900" alt="Lula e Alckmin em cerimônia de diplomação no TSE (foto de arquivo)">
+<div class="txt">
+<span class="chapeu">Política nacional</span>
+<h3>Lula e Alckmin são diplomados pelo TSE</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>Reeleitos, o presidente Lula e o vice Geraldo Alckmin receberam o diploma do Tribunal Superior Eleitoral nesta quinta-feira (10), etapa que antecede a posse.</p>
+<span class="fonte">Fonte: <a href="https://tvbrasil.ebc.com.br/reporter-brasil/2026/12/reporter-brasil-de-10-de-dezembro-de-2026-assista-na-integra" target="_blank" rel="noopener">TV Brasil</a></span></details>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edif%C3%ADcio%20sede%20do%20Banco%20Central%20do%20Brasil%20(16607833736).jpg?width=900" alt="Sede do Banco Central do Brasil">
+<div class="txt">
+<span class="chapeu">Economia</span>
+<h3>Copom mantém a Selic em 13,75% ao ano</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>A decisão do Banco Central foi criticada por entidades do setor produtivo e por centrais sindicais.</p>
+<span class="fonte">Fonte: <a href="https://tvbrasil.ebc.com.br/reporter-brasil/2026/12/reporter-brasil-de-10-de-dezembro-de-2026-assista-na-integra" target="_blank" rel="noopener">TV Brasil</a></span></details>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Thunderstorms%20Slowly%20Crawl%20Across%20Paraguay%20(CIRA%202024-04-24).png?width=900" alt="Tempestades sobre o Paraguai vistas por satélite (imagem de arquivo)">
+<div class="txt">
+<span class="chapeu">Paraguai</span>
+<h3>Paraguai decreta emergência após tempestade com ao menos 11 mortos</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>A situação de emergência vale por 30 dias em Assunção e em cinco departamentos do país.</p>
+<span class="fonte">Fonte: <a href="https://tvbrasil.ebc.com.br/reporter-brasil/2026/12/reporter-brasil-de-10-de-dezembro-de-2026-assista-na-integra" target="_blank" rel="noopener">TV Brasil</a></span></details>
+</div>
+</article>
+<article class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Eccles%20Building%20(26088200676).jpg?width=900" alt="Sede do Federal Reserve, em Washington">
+<div class="txt">
+<span class="chapeu">Estados Unidos</span>
+<h3>Fed sobe juros para a faixa de 4% a 4,25%</h3>
+<details class="mais"><summary><span class="abrir">Saiba mais ▾</span><span class="fechar">Fechar ▴</span></summary><p>O banco central americano elevou a taxa em 0,25 ponto e sinalizou mais duas altas em 2027.</p>
+<span class="fonte">Fonte: <a href="https://tvbrasil.ebc.com.br/reporter-brasil/2026/12/reporter-brasil-de-10-de-dezembro-de-2026-assista-na-integra" target="_blank" rel="noopener">TV Brasil</a></span></details>
+</div>
+</article>
+</div>
+</section></main>
+<footer><div class="wrap">
+<div class="logo"><span class="logoimg" role="img" aria-label="Logo Tarraqueta News"></span><div><b>TARRAQUETA NEWS</b></div></div>
+<p>Tarraqueta News · Notícias e entrevistas de Salvador, da Bahia, do Brasil e do mundo.</p>
+<p>Siga a Tarraqueta News: <a href="https://www.youtube.com/@tvtarraqueta" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.instagram.com/tvtarraqueta/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@tvtarraqueta" target="_blank" rel="noopener">TikTok</a> — @tvtarraqueta</p>
+<p>Os textos são resumos produzidos pela redação a partir das fontes indicadas em cada notícia.</p>
+<p class="creditos">Fotos: Wikimedia Commons — Fotos GOVBA (CC BY 2.0); AGECOM-Bahia (CC BY 2.0); Jcornelius (CC BY-SA 4.0); Agência CNT de Notícias (CC BY 2.0); A. Duarte (CC BY-SA 2.0); Rickgs007 (CC BY-SA 3.0); Paul R. Burley (CC BY-SA 4.0); JonasBR (CC BY-SA 4.0); Bahia Notícias (CC BY 2.0); Jaorge (CC BY-SA 4.0); Shaamunensu (CC0); Gilclei (uso livre); Cramunhao (CC BY 3.0); GajAmérica (CC BY-SA 4.0); PMDB Nacional (CC BY 2.0); NOAA/CPC (domínio público); NATO Training Mission-Afghanistan (CC BY-SA 2.0).</p>
+<p class="creditos">© 2026 Tarraqueta News</p>
+</div></footer>
+</body>
+</html>
